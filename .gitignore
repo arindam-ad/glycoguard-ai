@@ -1,0 +1,17 @@
+.env
+.venv/
+.run-venv/
+.deps/
+.tmp/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.sqlite3
+*.db
+*.db-journal
+*.log
+htmlcov/
+.coverage
