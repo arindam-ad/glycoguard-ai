@@ -17,6 +17,14 @@ flowchart TB
     queue --> notify[SMS / Push Notification Webhooks]
 ```
 
+## Documentation
+
+- [Project brief](docs/PROJECT_BRIEF.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [API guide](docs/API_GUIDE.md)
+- [Development guide](docs/DEVELOPMENT.md)
+- [Security and compliance notes](docs/SECURITY_AND_COMPLIANCE.md)
+
 ## Local Run
 
 1. Copy `.env.example` to `.env`.
